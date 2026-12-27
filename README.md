@@ -1,5 +1,8 @@
 # Custom DLL Proxy
 
+# Moved to Codeberg: https://codeberg.org/857seif/custom-dll-proxy
+This repo is now a read-only mirror. New commits, releases and issues are on Codeberg.
+
 > A lightweight, production-ready DLL proxying framework written in Rust. Drop it in, configure a text file, and hijack Windows DLL loads with full transparency to the host process.
 
 ---
